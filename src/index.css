@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+
+ @font-face {
+   font-family: popbold;
+   src: url(./assets/Fonts/Poppins-ExtraBold.ttf);
+ }
+
+ @font-face {
+   font-family: pop;
+   src: url(./assets/Fonts/Poppins-Light.ttf);
+ }
+
+ 
+
+ 
+@theme {
+  --animate-load: load 3s ease-out forwards;
+  --animate-fadein:  fadein 5s ease-in-out infinite alternate;
+
+@keyframes load {
+  0% {
+    clip-path: circle(0% at 50% 50%);
+  }
+ 
+  100% {
+    clip-path: circle(100% at 50% 50%);
+    opacity: 1;
+ 
+  }
+}
+ 
+@keyframes fadein {
+  0% {
+     box-shadow: 0 0 0 1rem rgba(0,0 ,0,0.25);
+  }
+ 
+  100% {
+    box-shadow: 0 0 3rem 5rem rgba(0,0,0,0.25);
+ 
+  }
+}
+}
+
+
+ 
